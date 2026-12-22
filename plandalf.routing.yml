@@ -1,0 +1,7 @@
+plandalf.settings:
+  path: '/admin/config/services/plandalf'
+  defaults:
+    _form: '\Drupal\plandalf\Form\SettingsForm'
+    _title: 'Plandalf'
+  requirements:
+    _permission: 'administer site configuration'

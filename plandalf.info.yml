@@ -1,0 +1,6 @@
+name: Plandalf
+type: module
+description: 'Place Buy buttons, inline Checkouts and Deadline timers with Drupal blocks.'
+core_version_requirement: ^11 || ^12
+package: Commerce
+configure: plandalf.settings

@@ -1,0 +1,4 @@
+plandalf.settings:
+  title: Plandalf
+  parent: system.admin_config_services
+  route_name: plandalf.settings

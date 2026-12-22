@@ -1,0 +1,6 @@
+services:
+  plandalf.library_invalidator:
+    class: Drupal\plandalf\LibraryInvalidator
+    arguments: ['@cache_tags.invalidator']
+    tags:
+      - { name: event_subscriber }

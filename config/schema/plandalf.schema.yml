@@ -1,0 +1,54 @@
+plandalf.settings:
+  type: config_object
+  label: 'Plandalf settings'
+  mapping:
+    host:
+      type: string
+      label: 'Plandalf host'
+    mode:
+      type: string
+      label: 'Default mode'
+      constraints:
+        Choice: [live, test]
+    sitewide:
+      type: boolean
+      label: 'Load on every page'
+
+block.settings.plandalf_inline:
+  type: block_settings
+  label: 'Inline Checkout'
+  mapping:
+    slug:
+      type: string
+      label: 'Slug'
+    mode:
+      type: string
+      label: 'Mode'
+
+block.settings.plandalf_buy:
+  type: block.settings.plandalf_inline
+  label: 'Buy button'
+  mapping:
+    frame:
+      type: string
+      label: 'Frame'
+    size:
+      type: string
+      label: 'Size'
+    timer:
+      type: string
+      label: 'Deadline timer slug'
+    caption:
+      type: label
+      label: 'Button text'
+
+block.settings.plandalf_timer:
+  type: block_settings
+  label: 'Deadline timer'
+  mapping:
+    slug:
+      type: string
+      label: 'Deadline timer slug'
+    frame:
+      type: string
+      label: 'Frame'
