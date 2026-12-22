@@ -38,6 +38,10 @@ system and leaves the site's content security policy in place. Review
 your script policy for the selected host. The module stores no account
 credentials and makes no server requests to Plandalf.
 
+## Test before you sell
+
+Test needs your site's address in Plandalf under **Settings → Advanced → Test domains**, and a Stripe test account. Without both, buyers get a live checkout even when the mode is Test. Look for the yellow **Test mode** strip before you pay with a test card. See [Test mode](https://plandalf.com/docs/get-started/test-mode).
+
 ## Removal and development
 
 Remove placements from your layouts and uninstall Plandalf on Extend
